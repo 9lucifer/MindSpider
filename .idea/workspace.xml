@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5812e31c-7cfb-4eda-af1a-4da2c663b6fd" name="更改" comment="" />
+    <list default="true" id="5812e31c-7cfb-4eda-af1a-4da2c663b6fd" name="更改" comment="feat:init" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -54,11 +54,24 @@
       <option name="presentableId" value="Default" />
       <updated>1769931039348</updated>
       <workItem from="1769931040553" duration="15000000" />
-      <workItem from="1772291490133" duration="808000" />
+      <workItem from="1772291490133" duration="1452000" />
     </task>
+    <task id="LOCAL-00001" summary="feat:init">
+      <option name="closed" value="true" />
+      <created>1772292389654</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1772292389654</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat:init" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat:init" />
   </component>
 </project>
