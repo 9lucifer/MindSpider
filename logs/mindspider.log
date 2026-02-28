@@ -1,0 +1,91 @@
+2026-02-01 15:53:18 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 15:53:18 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 15:53:18 | INFO     | __main__:init_database:120 - 初始化数据库...
+2026-02-01 15:53:18 | ERROR    | __main__:init_database:125 - 数据库初始化失败
+2026-02-01 15:54:06 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 15:54:06 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 15:54:06 | INFO     | __main__:init_database:120 - 初始化数据库...
+2026-02-01 15:54:06 | INFO     | __main__:init_database:122 - 数据库初始化成功
+2026-02-01 15:57:06 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 15:57:06 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 15:57:06 | INFO     | __main__:crawl_keywords:109 - 开始爬取关键词: ['AI']
+2026-02-01 15:57:06 | INFO     | crawler:crawl_keywords:407 - 处理关键词: AI
+2026-02-01 15:57:06 | INFO     | crawler:crawl_keyword:386 - 开始爬取 weibo - AI
+2026-02-01 15:57:09 | INFO     | crawler:init_browser:41 - weibo 浏览器初始化成功
+2026-02-01 15:57:09 | INFO     | crawler:search:84 - 访问微博搜索: https://s.weibo.com/weibo?q=AI&xsort=hot
+2026-02-01 15:57:16 | ERROR    | crawler:search:124 - 微博搜索失败: Timeout 5000ms exceeded.
+2026-02-01 15:57:17 | INFO     | crawler:close_browser:52 - weibo 浏览器已关闭
+2026-02-01 15:57:17 | INFO     | crawler:crawl_keyword:390 - weibo 爬取完成，共 0 条
+2026-02-01 15:57:17 | INFO     | __main__:crawl_keywords:115 - 爬取完成
+2026-02-01 16:00:16 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 16:00:16 | WARNING  | crawler:__init__:28 - MediaCrawler 不存在，请先复制: cp -r /Users/heybox/Desktop/BettaFish/MindSpider/DeepSentimentCrawling/MediaCrawler ./
+2026-02-01 16:00:16 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 16:00:16 | INFO     | __main__:crawl_keywords:109 - 开始爬取关键词: ['AI']
+2026-02-01 16:00:16 | INFO     | crawler:crawl_keywords:196 - 处理关键词: AI
+2026-02-01 16:00:16 | INFO     | crawler:crawl_keyword:137 - 开始爬取 weibo - AI
+2026-02-01 16:00:16 | INFO     | crawler:crawl_keyword:149 - 执行命令: /opt/anaconda3/envs/mindspider/bin/python /Users/heybox/Desktop/MindSpider/MediaCrawler/main.py --platform weibo --keywords AI --max-notes 50 --headless
+2026-02-01 16:00:16 | ERROR    | crawler:crawl_keyword:171 - weibo 爬取异常: [Errno 2] No such file or directory: '/Users/heybox/Desktop/MindSpider/MediaCrawler'
+2026-02-01 16:00:16 | INFO     | __main__:crawl_keywords:115 - 爬取完成
+2026-02-01 16:02:15 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 16:02:15 | INFO     | crawler:__init__:30 - MediaCrawler 路径: /Users/heybox/Desktop/MindSpider/MediaCrawler
+2026-02-01 16:02:15 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 16:02:15 | INFO     | __main__:crawl_keywords:109 - 开始爬取关键词: ['AI']
+2026-02-01 16:02:15 | INFO     | crawler:crawl_keywords:196 - 处理关键词: AI
+2026-02-01 16:02:15 | INFO     | crawler:crawl_keyword:137 - 开始爬取 weibo - AI
+2026-02-01 16:02:15 | INFO     | crawler:crawl_keyword:149 - 执行命令: /opt/anaconda3/envs/mindspider/bin/python /Users/heybox/Desktop/MindSpider/MediaCrawler/main.py --platform weibo --keywords AI --max-notes 50 --headless
+2026-02-01 16:02:15 | ERROR    | crawler:crawl_keyword:164 - weibo 爬取失败: Traceback (most recent call last):
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/main.py", line 16, in <module>
+    import cmd_arg
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/cmd_arg/__init__.py", line 12, in <module>
+    from .arg import *
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/cmd_arg/arg.py", line 20, in <module>
+    import typer
+ModuleNotFoundError: No module named 'typer'
+
+2026-02-01 16:02:15 | INFO     | __main__:crawl_keywords:115 - 爬取完成
+2026-02-01 16:03:21 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 16:03:21 | INFO     | crawler:__init__:30 - MediaCrawler 路径: /Users/heybox/Desktop/MindSpider/MediaCrawler
+2026-02-01 16:03:21 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 16:03:21 | INFO     | __main__:crawl_keywords:109 - 开始爬取关键词: ['AI']
+2026-02-01 16:03:21 | INFO     | crawler:crawl_keywords:196 - 处理关键词: AI
+2026-02-01 16:03:21 | INFO     | crawler:crawl_keyword:137 - 开始爬取 weibo - AI
+2026-02-01 16:03:21 | INFO     | crawler:crawl_keyword:149 - 执行命令: /opt/anaconda3/envs/mindspider/bin/python /Users/heybox/Desktop/MindSpider/MediaCrawler/main.py --platform weibo --keywords AI --max-notes 50 --headless
+2026-02-01 16:03:22 | ERROR    | crawler:crawl_keyword:164 - weibo 爬取失败: Traceback (most recent call last):
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/main.py", line 16, in <module>
+    import cmd_arg
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/cmd_arg/__init__.py", line 12, in <module>
+    from .arg import *
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/cmd_arg/arg.py", line 24, in <module>
+    from tools.utils import str2bool
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/tools/utils.py", line 15, in <module>
+    from .crawler_util import *
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/tools/crawler_util.py", line 27, in <module>
+    from PIL import Image, ImageDraw, ImageShow
+ModuleNotFoundError: No module named 'PIL'
+
+2026-02-01 16:03:22 | INFO     | __main__:crawl_keywords:115 - 爬取完成
+2026-02-01 16:07:22 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 16:07:22 | INFO     | crawler:__init__:30 - MediaCrawler 路径: /Users/heybox/Desktop/MindSpider/MediaCrawler
+2026-02-01 16:07:22 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化
+2026-02-01 16:07:22 | INFO     | __main__:crawl_keywords:109 - 开始爬取关键词: ['AI']
+2026-02-01 16:07:22 | INFO     | crawler:crawl_keywords:196 - 处理关键词: AI
+2026-02-01 16:07:22 | INFO     | crawler:crawl_keyword:137 - 开始爬取 weibo - AI
+2026-02-01 16:07:22 | INFO     | crawler:crawl_keyword:149 - 执行命令: /opt/anaconda3/envs/mindspider/bin/python /Users/heybox/Desktop/MindSpider/MediaCrawler/main.py --platform weibo --keywords AI --max-notes 50 --headless
+2026-02-01 16:08:14 | ERROR    | crawler:crawl_keyword:164 - weibo 爬取失败: /opt/anaconda3/envs/mindspider/lib/python3.11/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/main.py", line 25, in <module>
+    from media_platform.xhs import XiaoHongShuCrawler
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/media_platform/xhs/__init__.py", line 12, in <module>
+    from .core import XiaoHongShuCrawler
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/media_platform/xhs/core.py", line 36, in <module>
+    from .client import XiaoHongShuClient
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/media_platform/xhs/client.py", line 30, in <module>
+    from .extractor import XiaoHongShuExtractor
+  File "/Users/heybox/Desktop/MindSpider/MediaCrawler/media_platform/xhs/extractor.py", line 15, in <module>
+    import humps
+ModuleNotFoundError: No module named 'humps'
+
+2026-02-01 16:08:14 | INFO     | __main__:crawl_keywords:115 - 爬取完成
+2026-02-01 16:26:55 | WARNING  | topic_extractor:__init__:34 - LLM 未配置，将使用简单的关键词提取
+2026-02-01 16:26:55 | INFO     | __main__:__init__:38 - MindSpider 系统已初始化

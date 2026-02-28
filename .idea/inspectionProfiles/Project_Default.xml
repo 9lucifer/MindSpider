@@ -1,0 +1,86 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="etcd3" />
+          <option value="pytest" />
+          <option value="mock" />
+          <option value="coverage" />
+          <option value="crcmod" />
+          <option value="Django" />
+          <option value="gunicorn" />
+          <option value="django-ipware" />
+          <option value="djorm-ext-pool" />
+          <option value="googleapis-common-protos" />
+          <option value="grpcio" />
+          <option value="grpcio-tools" />
+          <option value="protobuf" />
+          <option value="mongoengine" />
+          <option value="psycopg2" />
+          <option value="pymongo" />
+          <option value="redis" />
+          <option value="cassandra-driver" />
+          <option value="elasticsearch" />
+          <option value="elasticsearch-dsl" />
+          <option value="backports.shutil-get-terminal-size" />
+          <option value="beautifulsoup4" />
+          <option value="click" />
+          <option value="cssselect" />
+          <option value="Cython" />
+          <option value="decorator" />
+          <option value="dnspython" />
+          <option value="enum34" />
+          <option value="esmre" />
+          <option value="furl" />
+          <option value="futures" />
+          <option value="geomet" />
+          <option value="ipaddress" />
+          <option value="ipython" />
+          <option value="ipython-genutils" />
+          <option value="line-profiler" />
+          <option value="lxml" />
+          <option value="M2Crypto" />
+          <option value="orderedmultidict" />
+          <option value="pathlib2" />
+          <option value="pexpect" />
+          <option value="pickleshare" />
+          <option value="Pillow" />
+          <option value="ply" />
+          <option value="prompt-toolkit" />
+          <option value="ptyprocess" />
+          <option value="pycrypto" />
+          <option value="pygeoip" />
+          <option value="Pygments" />
+          <option value="pylru" />
+          <option value="pyquery" />
+          <option value="python-dateutil" />
+          <option value="python-etcd" />
+          <option value="python-Levenshtein" />
+          <option value="python-memcached" />
+          <option value="pytz" />
+          <option value="qiniu" />
+          <option value="regex" />
+          <option value="requests" />
+          <option value="rongcloud" />
+          <option value="scandir" />
+          <option value="setproctitle" />
+          <option value="simplegeneric" />
+          <option value="simplejson" />
+          <option value="six" />
+          <option value="SQLAlchemy" />
+          <option value="traitlets" />
+          <option value="typing" />
+          <option value="ujson" />
+          <option value="urllib3" />
+          <option value="wcwidth" />
+          <option value="webencodings" />
+          <option value="xlrd" />
+          <option value="xlwt" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
